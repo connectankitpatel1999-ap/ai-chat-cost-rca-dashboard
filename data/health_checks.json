@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "label": "Synthetic Demo Data \u2014 recreated for portfolio demonstration.",
+  "as_of": "2026-12-15 09:00",
+  "benchmark_per_min": 100.0,
+  "seed": 42,
+  "heuristic_accuracy_pct": 57.8,
+  "billed_usd": 20409.37,
+  "attributed_usd": 19729.54
+ },
+ "checks": [
+  {
+   "check": "Source freshness within SLA",
+   "status": "warn",
+   "detail": "1 of 4 sources stale: runtime_tracker"
+  },
+  {
+   "check": "Every episode has generations",
+   "status": "pass",
+   "detail": "120 of 120 episodes matched"
+  },
+  {
+   "check": "Episode totals = sum of generations",
+   "status": "pass",
+   "detail": "$19,729.54 vs $19,729.54"
+  },
+  {
+   "check": "Billed credits = attributed spend",
+   "status": "warn",
+   "detail": "3.3% of billed spend unattributed ($680)"
+  },
+  {
+   "check": "No duplicate show IDs",
+   "status": "warn",
+   "detail": "2 legacy IDs map to live shows; 11 generation rows booked under them"
+  },
+  {
+   "check": "Final runtime present",
+   "status": "warn",
+   "detail": "8 recent episodes missing latest runtime (stale runtime tracker)"
+  },
+  {
+   "check": "No negative or zero costs",
+   "status": "pass",
+   "detail": "5,848 generation rows checked"
+  },
+  {
+   "check": "Regeneration labels complete",
+   "status": "pass",
+   "detail": "223 regenerations human-labelled"
+  }
+ ],
+ "sync": [
+  {
+   "source": "generations_db",
+   "last_synced": "2026-12-15 07:00",
+   "sla_hours": 6,
+   "age_hours": 2.0
+  },
+  {
+   "source": "chat_export",
+   "last_synced": "2026-12-15 04:00",
+   "sla_hours": 6,
+   "age_hours": 5.0
+  },
+  {
+   "source": "runtime_tracker",
+   "last_synced": "2026-12-14 02:00",
+   "sla_hours": 24,
+   "age_hours": 31.0
+  },
+  {
+   "source": "credit_ledger",
+   "last_synced": "2026-12-15 01:00",
+   "sla_hours": 24,
+   "age_hours": 8.0
+  }
+ ]
+}

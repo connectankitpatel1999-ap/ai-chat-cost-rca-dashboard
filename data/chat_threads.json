@@ -1,0 +1,2879 @@
+{
+ "SHW-1001-E01": [
+  {
+   "ts": "2026-12-02 10:56",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Swap to a low-angle shot for Lena's entrance in shot 19."
+  },
+  {
+   "ts": "2026-12-02 10:58",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 19 with the updated prompt (2 takes)."
+  },
+  {
+   "ts": "2026-12-02 11:30",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Make Kabir angrier in shot 11, she should slam the door."
+  },
+  {
+   "ts": "2026-12-02 11:31",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 2 takes ready for review in shot 11."
+  },
+  {
+   "ts": "2026-12-02 11:44",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Background flickers in shot 18, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-12-02 11:49",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 5 takes ready for review in shot 18."
+  }
+ ],
+ "SHW-1001-E02": [],
+ "SHW-1001-E03": [
+  {
+   "ts": "2026-12-10 10:26",
+   "role": "artist",
+   "who": "Artist A",
+   "text": "Change Theo's outfit to the red jacket for continuity with ep 2."
+  },
+  {
+   "ts": "2026-12-10 10:28",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 4 takes ready for review in shot 3."
+  },
+  {
+   "ts": "2026-12-10 10:55",
+   "role": "artist",
+   "who": "Artist A",
+   "text": "One more of shot 17 please."
+  },
+  {
+   "ts": "2026-12-10 11:01",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 6 new generations for shot 17."
+  }
+ ],
+ "SHW-1001-E04": [],
+ "SHW-1001-E05": [
+  {
+   "ts": "2026-11-02 10:39",
+   "role": "artist",
+   "who": "Artist D",
+   "text": "Background flickers in shot 13, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-11-02 10:45",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 2 takes ready for review in shot 13."
+  }
+ ],
+ "SHW-1001-E06": [
+  {
+   "ts": "2026-11-08 10:17",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "One more of shot 21 please."
+  },
+  {
+   "ts": "2026-11-08 10:21",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 4 new generations for shot 21."
+  },
+  {
+   "ts": "2026-11-08 10:33",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Need an alternate take of shot 2 for the trailer cut."
+  },
+  {
+   "ts": "2026-11-08 10:36",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 6 takes ready for review in shot 2."
+  },
+  {
+   "ts": "2026-11-08 11:22",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Change Kabir's outfit to the red jacket for continuity with ep 5."
+  },
+  {
+   "ts": "2026-11-08 11:27",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 6 takes ready for review in shot 3."
+  }
+ ],
+ "SHW-1001-E07": [
+  {
+   "ts": "2026-11-06 10:34",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Lip-sync is off by half a second in shot 4."
+  },
+  {
+   "ts": "2026-11-06 10:40",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 4 with the updated prompt (3 takes)."
+  }
+ ],
+ "SHW-1001-E08": [
+  {
+   "ts": "2026-11-13 10:47",
+   "role": "artist",
+   "who": "Artist I",
+   "text": "Trying shot 23 again."
+  },
+  {
+   "ts": "2026-11-13 10:50",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 23 with the updated prompt (3 takes)."
+  }
+ ],
+ "SHW-1001-E09": [
+  {
+   "ts": "2026-12-02 10:51",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Background flickers in shot 18, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-12-02 10:56",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 6 new generations for shot 18."
+  }
+ ],
+ "SHW-1001-E10": [],
+ "SHW-1001-E11": [
+  {
+   "ts": "2026-11-05 10:37",
+   "role": "artist",
+   "who": "Artist D",
+   "text": "Extending shot 3 by two seconds to fit the voice-over."
+  },
+  {
+   "ts": "2026-11-05 10:42",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 5 new generations for shot 3."
+  }
+ ],
+ "SHW-1001-E12": [],
+ "SHW-1002-E01": [
+  {
+   "ts": "2026-11-01 10:26",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Make Mira angrier in shot 3, she should slam the door."
+  },
+  {
+   "ts": "2026-11-01 10:27",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 3 takes ready for review in shot 3."
+  }
+ ],
+ "SHW-1002-E02": [
+  {
+   "ts": "2026-11-26 10:26",
+   "role": "artist",
+   "who": "Artist B",
+   "text": "Background flickers in shot 1, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-11-26 10:31",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 3 takes ready for review in shot 1."
+  },
+  {
+   "ts": "2026-11-26 11:25",
+   "role": "artist",
+   "who": "Artist B",
+   "text": "Extending shot 19 by two seconds to fit the voice-over."
+  },
+  {
+   "ts": "2026-11-26 11:30",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 3 new generations for shot 19."
+  },
+  {
+   "ts": "2026-11-26 12:38",
+   "role": "artist",
+   "who": "Artist B",
+   "text": "Make Arjun angrier in shot 18, she should slam the door."
+  },
+  {
+   "ts": "2026-11-26 12:41",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 2 new generations for shot 18."
+  }
+ ],
+ "SHW-1002-E03": [],
+ "SHW-1002-E04": [
+  {
+   "ts": "2026-11-21 10:18",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Need an alternate take of shot 18 for the trailer cut."
+  },
+  {
+   "ts": "2026-11-21 10:21",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 18 with the updated prompt (4 takes)."
+  }
+ ],
+ "SHW-1002-E05": [],
+ "SHW-1002-E06": [
+  {
+   "ts": "2026-11-12 11:02",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Change Mira's outfit to the red jacket for continuity with ep 5."
+  },
+  {
+   "ts": "2026-11-12 11:06",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 3 takes ready for review in shot 12."
+  },
+  {
+   "ts": "2026-11-12 11:21",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Need an alternate take of shot 22 for the trailer cut."
+  },
+  {
+   "ts": "2026-11-12 11:22",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 22 with the updated prompt (5 takes)."
+  }
+ ],
+ "SHW-1002-E07": [],
+ "SHW-1002-E08": [
+  {
+   "ts": "2026-11-15 10:42",
+   "role": "artist",
+   "who": "Artist G",
+   "text": "Change Lena's outfit to the red jacket for continuity with ep 7."
+  },
+  {
+   "ts": "2026-11-15 10:47",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 6 new generations for shot 24."
+  },
+  {
+   "ts": "2026-11-15 11:57",
+   "role": "artist",
+   "who": "Artist G",
+   "text": "Shot 17: Lena's hand has six fingers again, please regenerate."
+  },
+  {
+   "ts": "2026-11-15 11:59",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 17 with the updated prompt (5 takes)."
+  },
+  {
+   "ts": "2026-11-15 13:03",
+   "role": "artist",
+   "who": "Artist G",
+   "text": "Extending shot 16 by two seconds to fit the voice-over."
+  },
+  {
+   "ts": "2026-11-15 13:05",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 6 takes ready for review in shot 16."
+  },
+  {
+   "ts": "2026-11-15 13:23",
+   "role": "artist",
+   "who": "Artist G",
+   "text": "Lip-sync is off by half a second in shot 7."
+  },
+  {
+   "ts": "2026-11-15 13:26",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 7 with the updated prompt (3 takes)."
+  },
+  {
+   "ts": "2026-11-15 14:04",
+   "role": "artist",
+   "who": "Artist G",
+   "text": "Make Arjun angrier in shot 14, she should slam the door."
+  },
+  {
+   "ts": "2026-11-15 14:10",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 2 takes ready for review in shot 14."
+  }
+ ],
+ "SHW-1002-E09": [],
+ "SHW-1002-E10": [],
+ "SHW-1003-E01": [
+  {
+   "ts": "2026-11-14 10:28",
+   "role": "artist",
+   "who": "Artist B",
+   "text": "Regenerating shot 4."
+  },
+  {
+   "ts": "2026-11-14 10:29",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 5 new generations for shot 4."
+  },
+  {
+   "ts": "2026-11-14 11:27",
+   "role": "artist",
+   "who": "Artist B",
+   "text": "Make Mira angrier in shot 1, she should slam the door."
+  },
+  {
+   "ts": "2026-11-14 11:33",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 6 takes ready for review in shot 1."
+  }
+ ],
+ "SHW-1003-E02": [],
+ "SHW-1003-E03": [
+  {
+   "ts": "2026-11-04 10:35",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Lip-sync is off by half a second in shot 10."
+  },
+  {
+   "ts": "2026-11-04 10:38",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 10 with the updated prompt (3 takes)."
+  },
+  {
+   "ts": "2026-11-04 11:32",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Background flickers in shot 21, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-11-04 11:37",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 2 new generations for shot 21."
+  },
+  {
+   "ts": "2026-11-04 12:05",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "One more of shot 5 please."
+  },
+  {
+   "ts": "2026-11-04 12:09",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 5 new generations for shot 5."
+  },
+  {
+   "ts": "2026-11-04 12:37",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Regenerating shot 15."
+  },
+  {
+   "ts": "2026-11-04 12:43",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 15 with the updated prompt (4 takes)."
+  },
+  {
+   "ts": "2026-11-04 13:36",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Need an alternate take of shot 4 for the trailer cut."
+  },
+  {
+   "ts": "2026-11-04 13:40",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 4 with the updated prompt (2 takes)."
+  },
+  {
+   "ts": "2026-11-04 14:23",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Background flickers in shot 24, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-11-04 14:27",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 5 new generations for shot 24."
+  },
+  {
+   "ts": "2026-11-04 14:46",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "One more of shot 5 please."
+  },
+  {
+   "ts": "2026-11-04 14:52",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 3 new generations for shot 5."
+  },
+  {
+   "ts": "2026-11-04 15:57",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Background flickers in shot 10, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-11-04 15:59",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 2 new generations for shot 10."
+  }
+ ],
+ "SHW-1003-E04": [
+  {
+   "ts": "2026-11-06 10:28",
+   "role": "artist",
+   "who": "Artist D",
+   "text": "Change Lena's outfit to the red jacket for continuity with ep 3."
+  },
+  {
+   "ts": "2026-11-06 10:30",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 3 new generations for shot 1."
+  },
+  {
+   "ts": "2026-11-06 10:47",
+   "role": "artist",
+   "who": "Artist D",
+   "text": "Background flickers in shot 22, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-11-06 10:49",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 4 takes ready for review in shot 22."
+  },
+  {
+   "ts": "2026-11-06 11:19",
+   "role": "artist",
+   "who": "Artist D",
+   "text": "One more of shot 4 please."
+  },
+  {
+   "ts": "2026-11-06 11:24",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 6 takes ready for review in shot 4."
+  },
+  {
+   "ts": "2026-11-06 11:51",
+   "role": "artist",
+   "who": "Artist D",
+   "text": "Need an alternate take of shot 8 for the trailer cut."
+  },
+  {
+   "ts": "2026-11-06 11:56",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 2 takes ready for review in shot 8."
+  },
+  {
+   "ts": "2026-11-06 12:28",
+   "role": "artist",
+   "who": "Artist D",
+   "text": "Director wants shot 16 at night instead of dusk."
+  },
+  {
+   "ts": "2026-11-06 12:29",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 2 new generations for shot 16."
+  }
+ ],
+ "SHW-1003-E05": [
+  {
+   "ts": "2026-11-29 10:38",
+   "role": "artist",
+   "who": "Artist H",
+   "text": "Trying shot 2 again."
+  },
+  {
+   "ts": "2026-11-29 10:44",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 6 takes ready for review in shot 2."
+  },
+  {
+   "ts": "2026-11-29 11:25",
+   "role": "artist",
+   "who": "Artist H",
+   "text": "Shot 5: Lena's hand has six fingers again, please regenerate."
+  },
+  {
+   "ts": "2026-11-29 11:26",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 5 with the updated prompt (5 takes)."
+  },
+  {
+   "ts": "2026-11-29 12:25",
+   "role": "artist",
+   "who": "Artist H",
+   "text": "Extending shot 21 by two seconds to fit the voice-over."
+  },
+  {
+   "ts": "2026-11-29 12:30",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 6 takes ready for review in shot 21."
+  }
+ ],
+ "SHW-1003-E06": [],
+ "SHW-1003-E07": [
+  {
+   "ts": "2026-12-09 10:15",
+   "role": "artist",
+   "who": "Artist B",
+   "text": "Shot 18 is a new insert the script added, generating fresh."
+  },
+  {
+   "ts": "2026-12-09 10:20",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 3 new generations for shot 18."
+  },
+  {
+   "ts": "2026-12-09 10:45",
+   "role": "artist",
+   "who": "Artist B",
+   "text": "One more of shot 8 please."
+  },
+  {
+   "ts": "2026-12-09 10:46",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 3 new generations for shot 8."
+  }
+ ],
+ "SHW-1003-E08": [
+  {
+   "ts": "2026-10-31 11:05",
+   "role": "artist",
+   "who": "Artist J",
+   "text": "Trying shot 3 again."
+  },
+  {
+   "ts": "2026-10-31 11:07",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 5 takes ready for review in shot 3."
+  },
+  {
+   "ts": "2026-10-31 11:46",
+   "role": "artist",
+   "who": "Artist J",
+   "text": "Regenerating shot 9."
+  },
+  {
+   "ts": "2026-10-31 11:48",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 3 new generations for shot 9."
+  },
+  {
+   "ts": "2026-10-31 12:18",
+   "role": "artist",
+   "who": "Artist J",
+   "text": "Extending shot 22 by two seconds to fit the voice-over."
+  },
+  {
+   "ts": "2026-10-31 12:22",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 5 takes ready for review in shot 22."
+  },
+  {
+   "ts": "2026-10-31 13:23",
+   "role": "artist",
+   "who": "Artist J",
+   "text": "Shot 3 is a new insert the script added, generating fresh."
+  },
+  {
+   "ts": "2026-10-31 13:28",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 3 with the updated prompt (3 takes)."
+  }
+ ],
+ "SHW-1003-E09": [
+  {
+   "ts": "2026-11-18 10:58",
+   "role": "artist",
+   "who": "Artist A",
+   "text": "Regenerating shot 17."
+  },
+  {
+   "ts": "2026-11-18 11:03",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 17 with the updated prompt (3 takes)."
+  }
+ ],
+ "SHW-1003-E10": [
+  {
+   "ts": "2026-11-02 10:40",
+   "role": "artist",
+   "who": "Artist E",
+   "text": "Lip-sync is off by half a second in shot 22."
+  },
+  {
+   "ts": "2026-11-02 10:43",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 22 with the updated prompt (5 takes)."
+  },
+  {
+   "ts": "2026-11-02 11:15",
+   "role": "artist",
+   "who": "Artist E",
+   "text": "Regenerating shot 2."
+  },
+  {
+   "ts": "2026-11-02 11:19",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 2 takes ready for review in shot 2."
+  },
+  {
+   "ts": "2026-11-02 12:09",
+   "role": "artist",
+   "who": "Artist E",
+   "text": "Shot 2 is a new insert the script added, generating fresh."
+  },
+  {
+   "ts": "2026-11-02 12:12",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 2 with the updated prompt (6 takes)."
+  }
+ ],
+ "SHW-1003-E11": [],
+ "SHW-1004-E01": [
+  {
+   "ts": "2026-11-13 10:17",
+   "role": "artist",
+   "who": "Artist I",
+   "text": "One more of shot 15 please."
+  },
+  {
+   "ts": "2026-11-13 10:18",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 3 new generations for shot 15."
+  },
+  {
+   "ts": "2026-11-13 10:33",
+   "role": "artist",
+   "who": "Artist I",
+   "text": "Face drifts between frames in shot 23, Ravi looks like a different person."
+  },
+  {
+   "ts": "2026-11-13 10:37",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 5 new generations for shot 23."
+  },
+  {
+   "ts": "2026-11-13 11:39",
+   "role": "artist",
+   "who": "Artist I",
+   "text": "Trying shot 15 again."
+  },
+  {
+   "ts": "2026-11-13 11:45",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 2 new generations for shot 15."
+  }
+ ],
+ "SHW-1004-E02": [
+  {
+   "ts": "2026-12-13 10:35",
+   "role": "artist",
+   "who": "Artist J",
+   "text": "Background flickers in shot 21, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-12-13 10:41",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 21 with the updated prompt (3 takes)."
+  },
+  {
+   "ts": "2026-12-13 10:50",
+   "role": "artist",
+   "who": "Artist J",
+   "text": "Background flickers in shot 5, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-12-13 10:51",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 5 new generations for shot 5."
+  },
+  {
+   "ts": "2026-12-13 11:36",
+   "role": "artist",
+   "who": "Artist J",
+   "text": "Swap to a low-angle shot for Mira's entrance in shot 16."
+  },
+  {
+   "ts": "2026-12-13 11:38",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 5 new generations for shot 16."
+  }
+ ],
+ "SHW-1004-E03": [],
+ "SHW-1004-E04": [
+  {
+   "ts": "2026-11-11 11:00",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Trying shot 15 again."
+  },
+  {
+   "ts": "2026-11-11 11:02",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 5 new generations for shot 15."
+  },
+  {
+   "ts": "2026-11-11 11:39",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Swap to a low-angle shot for Kabir's entrance in shot 5."
+  },
+  {
+   "ts": "2026-11-11 11:43",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 3 new generations for shot 5."
+  },
+  {
+   "ts": "2026-11-11 11:58",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Director wants shot 20 at night instead of dusk."
+  },
+  {
+   "ts": "2026-11-11 12:01",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 20 with the updated prompt (2 takes)."
+  }
+ ],
+ "SHW-1004-E05": [
+  {
+   "ts": "2026-11-11 10:08",
+   "role": "artist",
+   "who": "Artist I",
+   "text": "Extending shot 14 by two seconds to fit the voice-over."
+  },
+  {
+   "ts": "2026-11-11 10:12",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 4 new generations for shot 14."
+  },
+  {
+   "ts": "2026-11-11 11:18",
+   "role": "artist",
+   "who": "Artist I",
+   "text": "Make Zoe angrier in shot 23, she should slam the door."
+  },
+  {
+   "ts": "2026-11-11 11:20",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 2 new generations for shot 23."
+  },
+  {
+   "ts": "2026-11-11 12:19",
+   "role": "artist",
+   "who": "Artist I",
+   "text": "Shot 1: Ravi's hand has six fingers again, please regenerate."
+  },
+  {
+   "ts": "2026-11-11 12:20",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 1 with the updated prompt (5 takes)."
+  }
+ ],
+ "SHW-1004-E06": [
+  {
+   "ts": "2026-11-25 10:48",
+   "role": "artist",
+   "who": "Artist K",
+   "text": "Shot 16: Theo's hand has six fingers again, please regenerate."
+  },
+  {
+   "ts": "2026-11-25 10:50",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 16 with the updated prompt (2 takes)."
+  }
+ ],
+ "SHW-1004-E07": [
+  {
+   "ts": "2026-10-31 11:08",
+   "role": "artist",
+   "who": "Artist K",
+   "text": "Lip-sync is off by half a second in shot 5."
+  },
+  {
+   "ts": "2026-10-31 11:14",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 4 new generations for shot 5."
+  }
+ ],
+ "SHW-1004-E08": [],
+ "SHW-1004-E09": [
+  {
+   "ts": "2026-11-29 10:36",
+   "role": "artist",
+   "who": "Artist H",
+   "text": "Swap to a low-angle shot for Arjun's entrance in shot 17."
+  },
+  {
+   "ts": "2026-11-29 10:42",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 3 new generations for shot 17."
+  },
+  {
+   "ts": "2026-11-29 10:58",
+   "role": "artist",
+   "who": "Artist H",
+   "text": "Face drifts between frames in shot 2, Ana looks like a different person."
+  },
+  {
+   "ts": "2026-11-29 10:59",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 3 new generations for shot 2."
+  },
+  {
+   "ts": "2026-11-29 11:53",
+   "role": "artist",
+   "who": "Artist H",
+   "text": "Face drifts between frames in shot 17, Kabir looks like a different person."
+  },
+  {
+   "ts": "2026-11-29 11:57",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 5 takes ready for review in shot 17."
+  },
+  {
+   "ts": "2026-11-29 12:23",
+   "role": "artist",
+   "who": "Artist H",
+   "text": "Background flickers in shot 6, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-11-29 12:28",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 4 takes ready for review in shot 6."
+  }
+ ],
+ "SHW-1004-E10": [
+  {
+   "ts": "2026-11-20 10:09",
+   "role": "artist",
+   "who": "Artist K",
+   "text": "Shot 15: Zoe's hand has six fingers again, please regenerate."
+  },
+  {
+   "ts": "2026-11-20 10:14",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 3 new generations for shot 15."
+  },
+  {
+   "ts": "2026-11-20 11:01",
+   "role": "artist",
+   "who": "Artist K",
+   "text": "Need an alternate take of shot 8 for the trailer cut."
+  },
+  {
+   "ts": "2026-11-20 11:07",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 8 with the updated prompt (5 takes)."
+  }
+ ],
+ "SHW-1004-E11": [
+  {
+   "ts": "2026-12-04 10:25",
+   "role": "artist",
+   "who": "Artist L",
+   "text": "Extending shot 1 by two seconds to fit the voice-over."
+  },
+  {
+   "ts": "2026-12-04 10:26",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 1 with the updated prompt (2 takes)."
+  }
+ ],
+ "SHW-1005-E01": [
+  {
+   "ts": "2026-11-07 11:07",
+   "role": "artist",
+   "who": "Artist D",
+   "text": "Background flickers in shot 2, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-11-07 11:09",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 3 takes ready for review in shot 2."
+  },
+  {
+   "ts": "2026-11-07 11:36",
+   "role": "artist",
+   "who": "Artist D",
+   "text": "Shot 13: Zoe's hand has six fingers again, please regenerate."
+  },
+  {
+   "ts": "2026-11-07 11:42",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 13 with the updated prompt (6 takes)."
+  }
+ ],
+ "SHW-1005-E02": [],
+ "SHW-1005-E03": [
+  {
+   "ts": "2026-11-05 10:46",
+   "role": "artist",
+   "who": "Artist K",
+   "text": "Trying shot 8 again."
+  },
+  {
+   "ts": "2026-11-05 10:47",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 6 new generations for shot 8."
+  },
+  {
+   "ts": "2026-11-05 11:50",
+   "role": "artist",
+   "who": "Artist K",
+   "text": "Shot 5: Lena's hand has six fingers again, please regenerate."
+  },
+  {
+   "ts": "2026-11-05 11:51",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 6 takes ready for review in shot 5."
+  },
+  {
+   "ts": "2026-11-05 12:35",
+   "role": "artist",
+   "who": "Artist K",
+   "text": "Lip-sync is off by half a second in shot 6."
+  },
+  {
+   "ts": "2026-11-05 12:38",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 4 takes ready for review in shot 6."
+  },
+  {
+   "ts": "2026-11-05 13:34",
+   "role": "artist",
+   "who": "Artist K",
+   "text": "Background flickers in shot 9, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-11-05 13:38",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 9 with the updated prompt (4 takes)."
+  },
+  {
+   "ts": "2026-11-05 14:11",
+   "role": "artist",
+   "who": "Artist K",
+   "text": "Extending shot 2 by two seconds to fit the voice-over."
+  },
+  {
+   "ts": "2026-11-05 14:15",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 2 with the updated prompt (4 takes)."
+  }
+ ],
+ "SHW-1005-E04": [],
+ "SHW-1005-E05": [
+  {
+   "ts": "2026-11-13 10:19",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Extending shot 21 by two seconds to fit the voice-over."
+  },
+  {
+   "ts": "2026-11-13 10:22",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 3 new generations for shot 21."
+  },
+  {
+   "ts": "2026-11-13 10:52",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Need an alternate take of shot 2 for the trailer cut."
+  },
+  {
+   "ts": "2026-11-13 10:56",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 2 with the updated prompt (4 takes)."
+  },
+  {
+   "ts": "2026-11-13 11:05",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Change Theo's outfit to the red jacket for continuity with ep 4."
+  },
+  {
+   "ts": "2026-11-13 11:10",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 6 new generations for shot 4."
+  },
+  {
+   "ts": "2026-11-13 11:38",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Lip-sync is off by half a second in shot 4."
+  },
+  {
+   "ts": "2026-11-13 11:40",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 2 new generations for shot 4."
+  },
+  {
+   "ts": "2026-11-13 12:49",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Change Ravi's outfit to the red jacket for continuity with ep 4."
+  },
+  {
+   "ts": "2026-11-13 12:50",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 3 takes ready for review in shot 9."
+  },
+  {
+   "ts": "2026-11-13 13:58",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Need an alternate take of shot 16 for the trailer cut."
+  },
+  {
+   "ts": "2026-11-13 14:02",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 6 new generations for shot 16."
+  },
+  {
+   "ts": "2026-11-13 15:00",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Lip-sync is off by half a second in shot 13."
+  },
+  {
+   "ts": "2026-11-13 15:05",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 6 takes ready for review in shot 13."
+  },
+  {
+   "ts": "2026-11-13 15:51",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Background flickers in shot 14, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-11-13 15:57",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 5 takes ready for review in shot 14."
+  }
+ ],
+ "SHW-1005-E06": [
+  {
+   "ts": "2026-11-21 10:11",
+   "role": "artist",
+   "who": "Artist H",
+   "text": "Director wants shot 9 at night instead of dusk."
+  },
+  {
+   "ts": "2026-11-21 10:14",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 2 new generations for shot 9."
+  },
+  {
+   "ts": "2026-11-21 10:59",
+   "role": "artist",
+   "who": "Artist H",
+   "text": "Extending shot 23 by two seconds to fit the voice-over."
+  },
+  {
+   "ts": "2026-11-21 11:03",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 3 new generations for shot 23."
+  },
+  {
+   "ts": "2026-11-21 11:44",
+   "role": "artist",
+   "who": "Artist H",
+   "text": "Trying shot 21 again."
+  },
+  {
+   "ts": "2026-11-21 11:49",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 2 new generations for shot 21."
+  },
+  {
+   "ts": "2026-11-21 12:02",
+   "role": "artist",
+   "who": "Artist H",
+   "text": "Extending shot 24 by two seconds to fit the voice-over."
+  },
+  {
+   "ts": "2026-11-21 12:05",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 3 takes ready for review in shot 24."
+  }
+ ],
+ "SHW-1005-E07": [
+  {
+   "ts": "2026-11-13 10:08",
+   "role": "artist",
+   "who": "Artist D",
+   "text": "Trying shot 9 again."
+  },
+  {
+   "ts": "2026-11-13 10:11",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 5 takes ready for review in shot 9."
+  },
+  {
+   "ts": "2026-11-13 11:02",
+   "role": "artist",
+   "who": "Artist D",
+   "text": "One more of shot 16 please."
+  },
+  {
+   "ts": "2026-11-13 11:07",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 16 with the updated prompt (4 takes)."
+  },
+  {
+   "ts": "2026-11-13 11:46",
+   "role": "artist",
+   "who": "Artist D",
+   "text": "Swap to a low-angle shot for Ana's entrance in shot 8."
+  },
+  {
+   "ts": "2026-11-13 11:47",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 4 new generations for shot 8."
+  }
+ ],
+ "SHW-1005-E08": [
+  {
+   "ts": "2026-11-11 10:44",
+   "role": "artist",
+   "who": "Artist E",
+   "text": "Shot 11: Kabir's hand has six fingers again, please regenerate."
+  },
+  {
+   "ts": "2026-11-11 10:48",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 11 with the updated prompt (4 takes)."
+  }
+ ],
+ "SHW-1005-E09": [
+  {
+   "ts": "2026-11-28 11:07",
+   "role": "artist",
+   "who": "Artist K",
+   "text": "Change Theo's outfit to the red jacket for continuity with ep 8."
+  },
+  {
+   "ts": "2026-11-28 11:12",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 3 with the updated prompt (6 takes)."
+  }
+ ],
+ "SHW-1005-E10": [
+  {
+   "ts": "2026-11-26 10:30",
+   "role": "artist",
+   "who": "Artist O",
+   "text": "Need an alternate take of shot 18 for the trailer cut."
+  },
+  {
+   "ts": "2026-11-26 10:34",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 18 with the updated prompt (2 takes)."
+  },
+  {
+   "ts": "2026-11-26 10:56",
+   "role": "artist",
+   "who": "Artist O",
+   "text": "Regenerating shot 7."
+  },
+  {
+   "ts": "2026-11-26 10:59",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 7 with the updated prompt (6 takes)."
+  },
+  {
+   "ts": "2026-11-26 11:48",
+   "role": "artist",
+   "who": "Artist O",
+   "text": "Make Theo angrier in shot 2, she should slam the door."
+  },
+  {
+   "ts": "2026-11-26 11:52",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 5 new generations for shot 2."
+  },
+  {
+   "ts": "2026-11-26 12:52",
+   "role": "artist",
+   "who": "Artist O",
+   "text": "Extending shot 19 by two seconds to fit the voice-over."
+  },
+  {
+   "ts": "2026-11-26 12:53",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 4 new generations for shot 19."
+  },
+  {
+   "ts": "2026-11-26 13:03",
+   "role": "artist",
+   "who": "Artist O",
+   "text": "Shot 13 is a new insert the script added, generating fresh."
+  },
+  {
+   "ts": "2026-11-26 13:05",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 5 new generations for shot 13."
+  }
+ ],
+ "SHW-1006-E01": [],
+ "SHW-1006-E02": [
+  {
+   "ts": "2026-11-04 10:34",
+   "role": "artist",
+   "who": "Artist H",
+   "text": "Shot 8: Kabir's hand has six fingers again, please regenerate."
+  },
+  {
+   "ts": "2026-11-04 10:38",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 4 takes ready for review in shot 8."
+  }
+ ],
+ "SHW-1006-E03": [
+  {
+   "ts": "2026-11-12 10:43",
+   "role": "artist",
+   "who": "Artist A",
+   "text": "Change Kabir's outfit to the red jacket for continuity with ep 2."
+  },
+  {
+   "ts": "2026-11-12 10:47",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 3 takes ready for review in shot 17."
+  },
+  {
+   "ts": "2026-11-12 11:00",
+   "role": "artist",
+   "who": "Artist A",
+   "text": "Change Arjun's outfit to the red jacket for continuity with ep 2."
+  },
+  {
+   "ts": "2026-11-12 11:05",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 6 new generations for shot 17."
+  },
+  {
+   "ts": "2026-11-12 11:57",
+   "role": "artist",
+   "who": "Artist A",
+   "text": "Make Ravi angrier in shot 14, she should slam the door."
+  },
+  {
+   "ts": "2026-11-12 12:00",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 14 with the updated prompt (5 takes)."
+  },
+  {
+   "ts": "2026-11-12 13:02",
+   "role": "artist",
+   "who": "Artist A",
+   "text": "Trying shot 6 again."
+  },
+  {
+   "ts": "2026-11-12 13:06",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 6 with the updated prompt (4 takes)."
+  }
+ ],
+ "SHW-1006-E04": [
+  {
+   "ts": "2026-11-10 10:29",
+   "role": "artist",
+   "who": "Artist F",
+   "text": "One more of shot 22 please."
+  },
+  {
+   "ts": "2026-11-10 10:35",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 22 with the updated prompt (3 takes)."
+  },
+  {
+   "ts": "2026-11-10 10:56",
+   "role": "artist",
+   "who": "Artist F",
+   "text": "Shot 17 is a new insert the script added, generating fresh."
+  },
+  {
+   "ts": "2026-11-10 11:00",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 4 takes ready for review in shot 17."
+  }
+ ],
+ "SHW-1006-E05": [
+  {
+   "ts": "2026-11-19 10:59",
+   "role": "artist",
+   "who": "Artist B",
+   "text": "Shot 12 is a new insert the script added, generating fresh."
+  },
+  {
+   "ts": "2026-11-19 11:00",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 5 new generations for shot 12."
+  },
+  {
+   "ts": "2026-11-19 11:39",
+   "role": "artist",
+   "who": "Artist B",
+   "text": "Background flickers in shot 22, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-11-19 11:45",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 22 with the updated prompt (2 takes)."
+  }
+ ],
+ "SHW-1006-E06": [
+  {
+   "ts": "2026-11-27 10:51",
+   "role": "artist",
+   "who": "Artist L",
+   "text": "Need an alternate take of shot 2 for the trailer cut."
+  },
+  {
+   "ts": "2026-11-27 10:54",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 3 takes ready for review in shot 2."
+  },
+  {
+   "ts": "2026-11-27 11:19",
+   "role": "artist",
+   "who": "Artist L",
+   "text": "Background flickers in shot 22, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-11-27 11:23",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 22 with the updated prompt (4 takes)."
+  },
+  {
+   "ts": "2026-11-27 11:45",
+   "role": "artist",
+   "who": "Artist L",
+   "text": "Face drifts between frames in shot 8, Mira looks like a different person."
+  },
+  {
+   "ts": "2026-11-27 11:46",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 8 with the updated prompt (4 takes)."
+  }
+ ],
+ "SHW-1006-E07": [
+  {
+   "ts": "2026-11-11 11:02",
+   "role": "artist",
+   "who": "Artist A",
+   "text": "Change Ana's outfit to the red jacket for continuity with ep 6."
+  },
+  {
+   "ts": "2026-11-11 11:07",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 6 takes ready for review in shot 21."
+  }
+ ],
+ "SHW-1006-E08": [
+  {
+   "ts": "2026-12-11 10:50",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Extending shot 1 by two seconds to fit the voice-over."
+  },
+  {
+   "ts": "2026-12-11 10:56",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 3 takes ready for review in shot 1."
+  },
+  {
+   "ts": "2026-12-11 11:39",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Lip-sync is off by half a second in shot 14."
+  },
+  {
+   "ts": "2026-12-11 11:44",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 14 with the updated prompt (4 takes)."
+  },
+  {
+   "ts": "2026-12-11 12:07",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Background flickers in shot 9, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-12-11 12:09",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 2 takes ready for review in shot 9."
+  },
+  {
+   "ts": "2026-12-11 12:32",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Trying shot 2 again."
+  },
+  {
+   "ts": "2026-12-11 12:35",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 2 with the updated prompt (5 takes)."
+  },
+  {
+   "ts": "2026-12-11 13:17",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Director wants shot 21 at night instead of dusk."
+  },
+  {
+   "ts": "2026-12-11 13:20",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 4 takes ready for review in shot 21."
+  },
+  {
+   "ts": "2026-12-11 14:30",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Regenerating shot 24."
+  },
+  {
+   "ts": "2026-12-11 14:36",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 4 takes ready for review in shot 24."
+  },
+  {
+   "ts": "2026-12-11 14:49",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Trying shot 19 again."
+  },
+  {
+   "ts": "2026-12-11 14:53",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 6 new generations for shot 19."
+  },
+  {
+   "ts": "2026-12-11 15:09",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Lip-sync is off by half a second in shot 18."
+  },
+  {
+   "ts": "2026-12-11 15:10",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 18 with the updated prompt (2 takes)."
+  },
+  {
+   "ts": "2026-12-11 15:38",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Change Theo's outfit to the red jacket for continuity with ep 7."
+  },
+  {
+   "ts": "2026-12-11 15:42",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 3 new generations for shot 15."
+  }
+ ],
+ "SHW-1006-E09": [
+  {
+   "ts": "2026-12-04 10:45",
+   "role": "artist",
+   "who": "Artist B",
+   "text": "Background flickers in shot 6, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-12-04 10:47",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 5 new generations for shot 6."
+  },
+  {
+   "ts": "2026-12-04 11:41",
+   "role": "artist",
+   "who": "Artist B",
+   "text": "Extending shot 5 by two seconds to fit the voice-over."
+  },
+  {
+   "ts": "2026-12-04 11:47",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 5 with the updated prompt (2 takes)."
+  },
+  {
+   "ts": "2026-12-04 11:55",
+   "role": "artist",
+   "who": "Artist B",
+   "text": "Trying shot 5 again."
+  },
+  {
+   "ts": "2026-12-04 12:01",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 4 new generations for shot 5."
+  }
+ ],
+ "SHW-1006-E10": [
+  {
+   "ts": "2026-12-08 11:00",
+   "role": "artist",
+   "who": "Artist K",
+   "text": "Director wants shot 11 at night instead of dusk."
+  },
+  {
+   "ts": "2026-12-08 11:01",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 5 new generations for shot 11."
+  },
+  {
+   "ts": "2026-12-08 11:24",
+   "role": "artist",
+   "who": "Artist K",
+   "text": "Shot 16 is a new insert the script added, generating fresh."
+  },
+  {
+   "ts": "2026-12-08 11:26",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 3 takes ready for review in shot 16."
+  },
+  {
+   "ts": "2026-12-08 12:28",
+   "role": "artist",
+   "who": "Artist K",
+   "text": "Director wants shot 10 at night instead of dusk."
+  },
+  {
+   "ts": "2026-12-08 12:33",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 2 takes ready for review in shot 10."
+  },
+  {
+   "ts": "2026-12-08 12:52",
+   "role": "artist",
+   "who": "Artist K",
+   "text": "Need an alternate take of shot 19 for the trailer cut."
+  },
+  {
+   "ts": "2026-12-08 12:57",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 19 with the updated prompt (5 takes)."
+  }
+ ],
+ "SHW-1006-E11": [
+  {
+   "ts": "2026-12-06 10:39",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Extending shot 14 by two seconds to fit the voice-over."
+  },
+  {
+   "ts": "2026-12-06 10:40",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 2 takes ready for review in shot 14."
+  }
+ ],
+ "SHW-1006-E12": [
+  {
+   "ts": "2026-12-14 10:42",
+   "role": "artist",
+   "who": "Artist L",
+   "text": "Regenerating shot 8."
+  },
+  {
+   "ts": "2026-12-14 10:43",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 6 new generations for shot 8."
+  }
+ ],
+ "SHW-1006-E13": [
+  {
+   "ts": "2026-11-14 11:05",
+   "role": "artist",
+   "who": "Artist O",
+   "text": "Lip-sync is off by half a second in shot 15."
+  },
+  {
+   "ts": "2026-11-14 11:06",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 5 takes ready for review in shot 15."
+  }
+ ],
+ "SHW-1007-E01": [],
+ "SHW-1007-E02": [
+  {
+   "ts": "2026-11-06 10:59",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Face drifts between frames in shot 4, Mira looks like a different person."
+  },
+  {
+   "ts": "2026-11-06 11:00",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 4 with the updated prompt (5 takes)."
+  },
+  {
+   "ts": "2026-11-06 12:04",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "One more of shot 24 please."
+  },
+  {
+   "ts": "2026-11-06 12:09",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 3 takes ready for review in shot 24."
+  },
+  {
+   "ts": "2026-11-06 12:49",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Face drifts between frames in shot 19, Lena looks like a different person."
+  },
+  {
+   "ts": "2026-11-06 12:50",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 3 takes ready for review in shot 19."
+  },
+  {
+   "ts": "2026-11-06 13:27",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Shot 16 is a new insert the script added, generating fresh."
+  },
+  {
+   "ts": "2026-11-06 13:31",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 16 with the updated prompt (4 takes)."
+  },
+  {
+   "ts": "2026-11-06 14:18",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Change Theo's outfit to the red jacket for continuity with ep 1."
+  },
+  {
+   "ts": "2026-11-06 14:19",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 2 new generations for shot 22."
+  },
+  {
+   "ts": "2026-11-06 14:51",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Lip-sync is off by half a second in shot 1."
+  },
+  {
+   "ts": "2026-11-06 14:57",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 1 with the updated prompt (5 takes)."
+  },
+  {
+   "ts": "2026-11-06 15:52",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Trying shot 7 again."
+  },
+  {
+   "ts": "2026-11-06 15:55",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 5 new generations for shot 7."
+  },
+  {
+   "ts": "2026-11-06 16:19",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Shot 4 is a new insert the script added, generating fresh."
+  },
+  {
+   "ts": "2026-11-06 16:23",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 3 new generations for shot 4."
+  }
+ ],
+ "SHW-1007-E03": [
+  {
+   "ts": "2026-11-10 10:21",
+   "role": "artist",
+   "who": "Artist J",
+   "text": "Regenerating shot 1."
+  },
+  {
+   "ts": "2026-11-10 10:23",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 1 with the updated prompt (2 takes)."
+  },
+  {
+   "ts": "2026-11-10 10:31",
+   "role": "artist",
+   "who": "Artist J",
+   "text": "Shot 14: Arjun's hand has six fingers again, please regenerate."
+  },
+  {
+   "ts": "2026-11-10 10:37",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 14 with the updated prompt (5 takes)."
+  }
+ ],
+ "SHW-1007-E04": [
+  {
+   "ts": "2026-11-23 10:40",
+   "role": "artist",
+   "who": "Artist E",
+   "text": "Change Lena's outfit to the red jacket for continuity with ep 3."
+  },
+  {
+   "ts": "2026-11-23 10:42",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 6 takes ready for review in shot 9."
+  }
+ ],
+ "SHW-1007-E05": [],
+ "SHW-1007-E06": [
+  {
+   "ts": "2026-11-08 10:17",
+   "role": "artist",
+   "who": "Artist N",
+   "text": "Trying shot 11 again."
+  },
+  {
+   "ts": "2026-11-08 10:19",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 4 new generations for shot 11."
+  }
+ ],
+ "SHW-1007-E07": [],
+ "SHW-1007-E08": [
+  {
+   "ts": "2026-12-01 10:17",
+   "role": "artist",
+   "who": "Artist G",
+   "text": "Shot 11 is a new insert the script added, generating fresh."
+  },
+  {
+   "ts": "2026-12-01 10:19",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 11 with the updated prompt (5 takes)."
+  },
+  {
+   "ts": "2026-12-01 11:09",
+   "role": "artist",
+   "who": "Artist G",
+   "text": "Change Zoe's outfit to the red jacket for continuity with ep 7."
+  },
+  {
+   "ts": "2026-12-01 11:14",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 11 with the updated prompt (5 takes)."
+  },
+  {
+   "ts": "2026-12-01 11:34",
+   "role": "artist",
+   "who": "Artist G",
+   "text": "Regenerating shot 7."
+  },
+  {
+   "ts": "2026-12-01 11:40",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 7 with the updated prompt (4 takes)."
+  }
+ ],
+ "SHW-1007-E09": [],
+ "SHW-1007-E10": [],
+ "SHW-1007-E11": [],
+ "SHW-1008-E01": [],
+ "SHW-1008-E02": [
+  {
+   "ts": "2026-11-17 11:03",
+   "role": "artist",
+   "who": "Artist P",
+   "text": "Trying shot 23 again."
+  },
+  {
+   "ts": "2026-11-17 11:07",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 5 new generations for shot 23."
+  }
+ ],
+ "SHW-1008-E03": [
+  {
+   "ts": "2026-12-04 10:20",
+   "role": "artist",
+   "who": "Artist A",
+   "text": "Make Kabir angrier in shot 6, she should slam the door."
+  },
+  {
+   "ts": "2026-12-04 10:21",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 3 new generations for shot 6."
+  },
+  {
+   "ts": "2026-12-04 10:34",
+   "role": "artist",
+   "who": "Artist A",
+   "text": "Shot 21: Lena's hand has six fingers again, please regenerate."
+  },
+  {
+   "ts": "2026-12-04 10:35",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 6 takes ready for review in shot 21."
+  },
+  {
+   "ts": "2026-12-04 10:53",
+   "role": "artist",
+   "who": "Artist A",
+   "text": "Regenerating shot 14."
+  },
+  {
+   "ts": "2026-12-04 10:55",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 14 with the updated prompt (5 takes)."
+  },
+  {
+   "ts": "2026-12-04 11:48",
+   "role": "artist",
+   "who": "Artist A",
+   "text": "Make Zoe angrier in shot 16, she should slam the door."
+  },
+  {
+   "ts": "2026-12-04 11:49",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 16 with the updated prompt (6 takes)."
+  },
+  {
+   "ts": "2026-12-04 12:44",
+   "role": "artist",
+   "who": "Artist A",
+   "text": "Extending shot 15 by two seconds to fit the voice-over."
+  },
+  {
+   "ts": "2026-12-04 12:47",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 15 with the updated prompt (4 takes)."
+  },
+  {
+   "ts": "2026-12-04 13:04",
+   "role": "artist",
+   "who": "Artist A",
+   "text": "Swap to a low-angle shot for Mira's entrance in shot 5."
+  },
+  {
+   "ts": "2026-12-04 13:09",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 4 new generations for shot 5."
+  }
+ ],
+ "SHW-1008-E04": [
+  {
+   "ts": "2026-11-01 10:26",
+   "role": "artist",
+   "who": "Artist F",
+   "text": "Lip-sync is off by half a second in shot 5."
+  },
+  {
+   "ts": "2026-11-01 10:30",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 6 new generations for shot 5."
+  }
+ ],
+ "SHW-1008-E05": [
+  {
+   "ts": "2026-11-28 10:23",
+   "role": "artist",
+   "who": "Artist D",
+   "text": "Lip-sync is off by half a second in shot 19."
+  },
+  {
+   "ts": "2026-11-28 10:29",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 19 with the updated prompt (4 takes)."
+  },
+  {
+   "ts": "2026-11-28 10:56",
+   "role": "artist",
+   "who": "Artist D",
+   "text": "Change Mira's outfit to the red jacket for continuity with ep 4."
+  },
+  {
+   "ts": "2026-11-28 11:02",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 20 with the updated prompt (6 takes)."
+  }
+ ],
+ "SHW-1008-E06": [
+  {
+   "ts": "2026-12-14 10:29",
+   "role": "artist",
+   "who": "Artist N",
+   "text": "Trying shot 11 again."
+  },
+  {
+   "ts": "2026-12-14 10:35",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 5 new generations for shot 11."
+  }
+ ],
+ "SHW-1008-E07": [],
+ "SHW-1008-E08": [],
+ "SHW-1008-E09": [
+  {
+   "ts": "2026-12-08 10:30",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "One more of shot 20 please."
+  },
+  {
+   "ts": "2026-12-08 10:33",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 6 new generations for shot 20."
+  },
+  {
+   "ts": "2026-12-08 10:45",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Make Arjun angrier in shot 2, she should slam the door."
+  },
+  {
+   "ts": "2026-12-08 10:46",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 5 new generations for shot 2."
+  },
+  {
+   "ts": "2026-12-08 11:30",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Shot 21: Mira's hand has six fingers again, please regenerate."
+  },
+  {
+   "ts": "2026-12-08 11:34",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 21 with the updated prompt (5 takes)."
+  },
+  {
+   "ts": "2026-12-08 12:31",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Background flickers in shot 16, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-12-08 12:37",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 2 new generations for shot 16."
+  },
+  {
+   "ts": "2026-12-08 13:27",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "One more of shot 22 please."
+  },
+  {
+   "ts": "2026-12-08 13:29",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 22 with the updated prompt (3 takes)."
+  },
+  {
+   "ts": "2026-12-08 13:37",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Need an alternate take of shot 12 for the trailer cut."
+  },
+  {
+   "ts": "2026-12-08 13:41",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 2 takes ready for review in shot 12."
+  },
+  {
+   "ts": "2026-12-08 13:59",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Lip-sync is off by half a second in shot 11."
+  },
+  {
+   "ts": "2026-12-08 14:05",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 3 takes ready for review in shot 11."
+  },
+  {
+   "ts": "2026-12-08 14:21",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Shot 13 is a new insert the script added, generating fresh."
+  },
+  {
+   "ts": "2026-12-08 14:25",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 4 new generations for shot 13."
+  }
+ ],
+ "SHW-1008-E10": [
+  {
+   "ts": "2026-12-08 10:43",
+   "role": "artist",
+   "who": "Artist O",
+   "text": "Shot 16 is a new insert the script added, generating fresh."
+  },
+  {
+   "ts": "2026-12-08 10:47",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 16 with the updated prompt (2 takes)."
+  }
+ ],
+ "SHW-1008-E11": [
+  {
+   "ts": "2026-11-11 10:51",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Extending shot 15 by two seconds to fit the voice-over."
+  },
+  {
+   "ts": "2026-11-11 10:54",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 6 takes ready for review in shot 15."
+  }
+ ],
+ "SHW-1008-E12": [
+  {
+   "ts": "2026-11-15 11:09",
+   "role": "artist",
+   "who": "Artist F",
+   "text": "Regenerating shot 20."
+  },
+  {
+   "ts": "2026-11-15 11:14",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 20 with the updated prompt (3 takes)."
+  },
+  {
+   "ts": "2026-11-15 11:32",
+   "role": "artist",
+   "who": "Artist F",
+   "text": "Background flickers in shot 17, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-11-15 11:33",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 5 new generations for shot 17."
+  }
+ ],
+ "SHW-1008-E13": [
+  {
+   "ts": "2026-12-14 10:58",
+   "role": "artist",
+   "who": "Artist J",
+   "text": "Swap to a low-angle shot for Mira's entrance in shot 22."
+  },
+  {
+   "ts": "2026-12-14 11:01",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 22 with the updated prompt (6 takes)."
+  },
+  {
+   "ts": "2026-12-14 11:13",
+   "role": "artist",
+   "who": "Artist J",
+   "text": "Background flickers in shot 22, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-12-14 11:16",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 22 with the updated prompt (5 takes)."
+  },
+  {
+   "ts": "2026-12-14 11:28",
+   "role": "artist",
+   "who": "Artist J",
+   "text": "Lip-sync is off by half a second in shot 11."
+  },
+  {
+   "ts": "2026-12-14 11:30",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 11 with the updated prompt (6 takes)."
+  },
+  {
+   "ts": "2026-12-14 11:42",
+   "role": "artist",
+   "who": "Artist J",
+   "text": "Swap to a low-angle shot for Lena's entrance in shot 24."
+  },
+  {
+   "ts": "2026-12-14 11:47",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 24 with the updated prompt (2 takes)."
+  },
+  {
+   "ts": "2026-12-14 12:41",
+   "role": "artist",
+   "who": "Artist J",
+   "text": "Shot 19: Kabir's hand has six fingers again, please regenerate."
+  },
+  {
+   "ts": "2026-12-14 12:45",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 19 with the updated prompt (6 takes)."
+  }
+ ],
+ "SHW-1009-E01": [
+  {
+   "ts": "2026-11-08 10:22",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Lip-sync is off by half a second in shot 9."
+  },
+  {
+   "ts": "2026-11-08 10:27",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 4 takes ready for review in shot 9."
+  },
+  {
+   "ts": "2026-11-08 10:49",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Need an alternate take of shot 22 for the trailer cut."
+  },
+  {
+   "ts": "2026-11-08 10:50",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 22 with the updated prompt (3 takes)."
+  },
+  {
+   "ts": "2026-11-08 11:40",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Background flickers in shot 24, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-11-08 11:45",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 24 with the updated prompt (6 takes)."
+  },
+  {
+   "ts": "2026-11-08 11:59",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Extending shot 4 by two seconds to fit the voice-over."
+  },
+  {
+   "ts": "2026-11-08 12:00",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 4 with the updated prompt (3 takes)."
+  },
+  {
+   "ts": "2026-11-08 12:38",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Make Ravi angrier in shot 4, she should slam the door."
+  },
+  {
+   "ts": "2026-11-08 12:41",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 2 takes ready for review in shot 4."
+  },
+  {
+   "ts": "2026-11-08 13:10",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Shot 10 is a new insert the script added, generating fresh."
+  },
+  {
+   "ts": "2026-11-08 13:14",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 10 with the updated prompt (4 takes)."
+  }
+ ],
+ "SHW-1009-E02": [],
+ "SHW-1009-E03": [],
+ "SHW-1009-E04": [
+  {
+   "ts": "2026-11-16 10:31",
+   "role": "artist",
+   "who": "Artist H",
+   "text": "Background flickers in shot 10, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-11-16 10:36",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 4 new generations for shot 10."
+  },
+  {
+   "ts": "2026-11-16 10:44",
+   "role": "artist",
+   "who": "Artist H",
+   "text": "Director wants shot 8 at night instead of dusk."
+  },
+  {
+   "ts": "2026-11-16 10:48",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 4 new generations for shot 8."
+  },
+  {
+   "ts": "2026-11-16 11:06",
+   "role": "artist",
+   "who": "Artist H",
+   "text": "One more of shot 12 please."
+  },
+  {
+   "ts": "2026-11-16 11:12",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 12 with the updated prompt (2 takes)."
+  },
+  {
+   "ts": "2026-11-16 12:19",
+   "role": "artist",
+   "who": "Artist H",
+   "text": "Shot 22 is a new insert the script added, generating fresh."
+  },
+  {
+   "ts": "2026-11-16 12:20",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 22 with the updated prompt (2 takes)."
+  }
+ ],
+ "SHW-1009-E05": [
+  {
+   "ts": "2026-11-08 10:17",
+   "role": "artist",
+   "who": "Artist L",
+   "text": "Regenerating shot 19."
+  },
+  {
+   "ts": "2026-11-08 10:18",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 3 takes ready for review in shot 19."
+  }
+ ],
+ "SHW-1009-E06": [],
+ "SHW-1009-E07": [
+  {
+   "ts": "2026-11-11 10:22",
+   "role": "artist",
+   "who": "Artist A",
+   "text": "Need an alternate take of shot 11 for the trailer cut."
+  },
+  {
+   "ts": "2026-11-11 10:25",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 11 with the updated prompt (5 takes)."
+  }
+ ],
+ "SHW-1009-E08": [
+  {
+   "ts": "2026-12-11 11:06",
+   "role": "artist",
+   "who": "Artist L",
+   "text": "Need an alternate take of shot 15 for the trailer cut."
+  },
+  {
+   "ts": "2026-12-11 11:07",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 15 with the updated prompt (4 takes)."
+  },
+  {
+   "ts": "2026-12-11 11:48",
+   "role": "artist",
+   "who": "Artist L",
+   "text": "Background flickers in shot 11, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-12-11 11:50",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 11 with the updated prompt (4 takes)."
+  },
+  {
+   "ts": "2026-12-11 12:45",
+   "role": "artist",
+   "who": "Artist L",
+   "text": "Face drifts between frames in shot 18, Ravi looks like a different person."
+  },
+  {
+   "ts": "2026-12-11 12:46",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 6 takes ready for review in shot 18."
+  }
+ ],
+ "SHW-1009-E09": [
+  {
+   "ts": "2026-11-05 10:37",
+   "role": "artist",
+   "who": "Artist I",
+   "text": "Make Theo angrier in shot 24, she should slam the door."
+  },
+  {
+   "ts": "2026-11-05 10:43",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 3 new generations for shot 24."
+  },
+  {
+   "ts": "2026-11-05 10:58",
+   "role": "artist",
+   "who": "Artist I",
+   "text": "One more of shot 3 please."
+  },
+  {
+   "ts": "2026-11-05 11:02",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 6 new generations for shot 3."
+  },
+  {
+   "ts": "2026-11-05 11:55",
+   "role": "artist",
+   "who": "Artist I",
+   "text": "Background flickers in shot 2, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-11-05 11:59",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 5 takes ready for review in shot 2."
+  },
+  {
+   "ts": "2026-11-05 12:48",
+   "role": "artist",
+   "who": "Artist I",
+   "text": "Face drifts between frames in shot 15, Ana looks like a different person."
+  },
+  {
+   "ts": "2026-11-05 12:51",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 6 takes ready for review in shot 15."
+  }
+ ],
+ "SHW-1009-E10": [
+  {
+   "ts": "2026-11-24 11:03",
+   "role": "artist",
+   "who": "Artist F",
+   "text": "Shot 3: Arjun's hand has six fingers again, please regenerate."
+  },
+  {
+   "ts": "2026-11-24 11:06",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 3 takes ready for review in shot 3."
+  },
+  {
+   "ts": "2026-11-24 11:51",
+   "role": "artist",
+   "who": "Artist F",
+   "text": "Face drifts between frames in shot 24, Ana looks like a different person."
+  },
+  {
+   "ts": "2026-11-24 11:57",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 2 new generations for shot 24."
+  },
+  {
+   "ts": "2026-11-24 12:21",
+   "role": "artist",
+   "who": "Artist F",
+   "text": "Swap to a low-angle shot for Ravi's entrance in shot 16."
+  },
+  {
+   "ts": "2026-11-24 12:25",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 16 with the updated prompt (3 takes)."
+  },
+  {
+   "ts": "2026-11-24 13:35",
+   "role": "artist",
+   "who": "Artist F",
+   "text": "One more of shot 9 please."
+  },
+  {
+   "ts": "2026-11-24 13:36",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 9 with the updated prompt (3 takes)."
+  },
+  {
+   "ts": "2026-11-24 14:34",
+   "role": "artist",
+   "who": "Artist F",
+   "text": "Need an alternate take of shot 22 for the trailer cut."
+  },
+  {
+   "ts": "2026-11-24 14:35",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 22 with the updated prompt (6 takes)."
+  }
+ ],
+ "SHW-1009-E11": [],
+ "SHW-1009-E12": [
+  {
+   "ts": "2026-11-11 10:16",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Change Ravi's outfit to the red jacket for continuity with ep 11."
+  },
+  {
+   "ts": "2026-11-11 10:22",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 3 new generations for shot 19."
+  }
+ ],
+ "SHW-1009-E13": [],
+ "SHW-1009-E14": [],
+ "SHW-1010-E01": [
+  {
+   "ts": "2026-12-02 10:09",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Extending shot 15 by two seconds to fit the voice-over."
+  },
+  {
+   "ts": "2026-12-02 10:15",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 5 takes ready for review in shot 15."
+  },
+  {
+   "ts": "2026-12-02 11:19",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Trying shot 19 again."
+  },
+  {
+   "ts": "2026-12-02 11:25",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 19 with the updated prompt (3 takes)."
+  },
+  {
+   "ts": "2026-12-02 12:24",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Background flickers in shot 5, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-12-02 12:25",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 5 new generations for shot 5."
+  }
+ ],
+ "SHW-1010-E02": [
+  {
+   "ts": "2026-11-05 10:39",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Director wants shot 12 at night instead of dusk."
+  },
+  {
+   "ts": "2026-11-05 10:44",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 4 new generations for shot 12."
+  },
+  {
+   "ts": "2026-11-05 11:05",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Swap to a low-angle shot for Zoe's entrance in shot 6."
+  },
+  {
+   "ts": "2026-11-05 11:10",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 6 takes ready for review in shot 6."
+  },
+  {
+   "ts": "2026-11-05 12:19",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Make Mira angrier in shot 17, she should slam the door."
+  },
+  {
+   "ts": "2026-11-05 12:20",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 17 with the updated prompt (3 takes)."
+  }
+ ],
+ "SHW-1010-E03": [
+  {
+   "ts": "2026-12-02 11:08",
+   "role": "artist",
+   "who": "Artist M",
+   "text": "Swap to a low-angle shot for Zoe's entrance in shot 14."
+  },
+  {
+   "ts": "2026-12-02 11:09",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 5 new generations for shot 14."
+  }
+ ],
+ "SHW-1010-E04": [
+  {
+   "ts": "2026-11-18 11:08",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Shot 11 is a new insert the script added, generating fresh."
+  },
+  {
+   "ts": "2026-11-18 11:14",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 3 takes ready for review in shot 11."
+  },
+  {
+   "ts": "2026-11-18 12:12",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Background flickers in shot 8, regenerate with the same prompt."
+  },
+  {
+   "ts": "2026-11-18 12:13",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 5 takes ready for review in shot 8."
+  },
+  {
+   "ts": "2026-11-18 12:59",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Need an alternate take of shot 16 for the trailer cut."
+  },
+  {
+   "ts": "2026-11-18 13:04",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 16 with the updated prompt (6 takes)."
+  },
+  {
+   "ts": "2026-11-18 13:37",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Face drifts between frames in shot 22, Kabir looks like a different person."
+  },
+  {
+   "ts": "2026-11-18 13:42",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 22 with the updated prompt (2 takes)."
+  },
+  {
+   "ts": "2026-11-18 14:41",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Shot 8: Mira's hand has six fingers again, please regenerate."
+  },
+  {
+   "ts": "2026-11-18 14:43",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 5 takes ready for review in shot 8."
+  },
+  {
+   "ts": "2026-11-18 15:25",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Face drifts between frames in shot 1, Kabir looks like a different person."
+  },
+  {
+   "ts": "2026-11-18 15:30",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 4 takes ready for review in shot 1."
+  },
+  {
+   "ts": "2026-11-18 16:24",
+   "role": "artist",
+   "who": "Artist C",
+   "text": "Regenerating shot 18."
+  },
+  {
+   "ts": "2026-11-18 16:27",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 18 with the updated prompt (5 takes)."
+  }
+ ],
+ "SHW-1010-E05": [],
+ "SHW-1010-E06": [
+  {
+   "ts": "2026-11-29 10:18",
+   "role": "artist",
+   "who": "Artist H",
+   "text": "Shot 11 is a new insert the script added, generating fresh."
+  },
+  {
+   "ts": "2026-11-29 10:24",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 11 with the updated prompt (3 takes)."
+  }
+ ],
+ "SHW-1010-E07": [],
+ "SHW-1010-E08": [],
+ "SHW-1010-E09": [],
+ "SHW-1010-E10": [
+  {
+   "ts": "2026-11-03 10:17",
+   "role": "artist",
+   "who": "Artist J",
+   "text": "Shot 1: Ravi's hand has six fingers again, please regenerate."
+  },
+  {
+   "ts": "2026-11-03 10:18",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 2 new generations for shot 1."
+  }
+ ],
+ "SHW-1010-E11": [],
+ "SHW-1010-E12": [],
+ "SHW-1010-E13": [
+  {
+   "ts": "2026-11-02 10:21",
+   "role": "artist",
+   "who": "Artist I",
+   "text": "Make Zoe angrier in shot 7, she should slam the door."
+  },
+  {
+   "ts": "2026-11-02 10:22",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 7 with the updated prompt (6 takes)."
+  },
+  {
+   "ts": "2026-11-02 10:31",
+   "role": "artist",
+   "who": "Artist I",
+   "text": "Director wants shot 1 at night instead of dusk."
+  },
+  {
+   "ts": "2026-11-02 10:33",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Done. 3 takes ready for review in shot 1."
+  }
+ ],
+ "SHW-1010-E14": [
+  {
+   "ts": "2026-11-23 10:29",
+   "role": "artist",
+   "who": "Artist H",
+   "text": "Face drifts between frames in shot 23, Mira looks like a different person."
+  },
+  {
+   "ts": "2026-11-23 10:30",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Regenerated shot 23 with the updated prompt (4 takes)."
+  },
+  {
+   "ts": "2026-11-23 11:34",
+   "role": "artist",
+   "who": "Artist H",
+   "text": "Lip-sync is off by half a second in shot 7."
+  },
+  {
+   "ts": "2026-11-23 11:35",
+   "role": "agent",
+   "who": "Studio Agent",
+   "text": "Queued 3 new generations for shot 7."
+  }
+ ],
+ "SHW-1010-E15": []
+}
